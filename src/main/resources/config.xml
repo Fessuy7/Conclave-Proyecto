@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <businessLogic local="false">
+        <businessLogicNode>localhost</businessLogicNode>
+        <businessLogicPort>9999</businessLogicPort>
+        <businessLogicName>ConclaveWS</businessLogicName>
+    </businessLogic>
+    <database local="false" initialize="true">
+        <databaseNode>localhost</databaseNode>
+        <dbFilename>ConclaveDB.odb</dbFilename>
+        <databasePort>6136</databasePort>
+        <user>admin</user>
+        <password>admin</password>
+    </database>
+    <locale>es</locale>
+</config>

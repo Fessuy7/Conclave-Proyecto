@@ -1,0 +1,121 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-08 13:48:39 #1 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\products.temp' is opened by 37112@LENOVO
+
+[2026-05-08 13:48:39 #2 type.registry] 
+New type domain.Persona
+
+[2026-05-08 13:48:39 #3 type.registry] 
+New type domain.Cardenal
+
+[2026-05-08 13:48:39 #4 type] 
+Type domain.Persona is not enhanced.
+
+[2026-05-08 13:48:39 #5 type] 
+Type domain.Cardenal is not enhanced.
+
+[2026-05-08 13:48:40 #6 type.registry] 
+New type domain.Votacion
+
+[2026-05-08 13:48:40 #7 type] 
+Type domain.Votacion is not enhanced.
+
+[2026-05-08 13:48:40 #8 type.registry] 
+New type domain.Voto
+
+[2026-05-08 13:48:40 #9 type] 
+Type domain.Voto is not enhanced.
+
+[2026-05-08 13:48:40 #10 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-05-08 13:48:40 #11 type.registry] 
+New type java.util.ArrayList<domain.Votacion>
+
+[2026-05-08 13:48:40 #12 type.registry] 
+New type com.objectdb.o.LMT
+
+[2026-05-08 13:48:40 #13 type.registry] 
+New type com.objectdb.o.VAL
+
+[2026-05-08 13:48:40 #14 type.registry] 
+New type com.objectdb.o.RFV
+
+[2026-05-08 13:48:40 #15 type.registry] 
+New type domain.Conclave
+
+[2026-05-08 13:48:40 #16 type] 
+Type domain.Conclave is not enhanced.
+
+[2026-05-08 13:48:40 #17 type.registry] 
+New type domain.Papa
+
+[2026-05-08 13:48:40 #18 type] 
+Type domain.Papa is not enhanced.
+
+[2026-05-08 13:48:40 #19 type.registry] 
+New type java.util.ArrayList<domain.Cardenal>
+
+[2026-05-08 13:48:40 #20 type.registry] 
+New type java.util.ArrayList<domain.Voto>
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-08 20:51:29 #1 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\products.temp' is opened by 44696@LENOVO
+
+[2026-05-08 20:51:30 #2 type.registry] 
+New type domain.Persona
+
+[2026-05-08 20:51:30 #3 type.registry] 
+New type domain.Cardenal
+
+[2026-05-08 20:51:30 #4 type] 
+Type domain.Persona is not enhanced.
+
+[2026-05-08 20:51:30 #5 type] 
+Type domain.Cardenal is not enhanced.
+
+[2026-05-08 20:51:30 #6 type.registry] 
+New type domain.Votacion
+
+[2026-05-08 20:51:30 #7 type] 
+Type domain.Votacion is not enhanced.
+
+[2026-05-08 20:51:30 #8 type.registry] 
+New type domain.Voto
+
+[2026-05-08 20:51:30 #9 type] 
+Type domain.Voto is not enhanced.
+
+[2026-05-08 20:51:30 #10 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-05-08 20:51:30 #11 type.registry] 
+New type java.util.ArrayList<domain.Votacion>
+
+[2026-05-08 20:51:48 #12 type.registry] 
+New type com.objectdb.o.LMT
+
+[2026-05-08 20:51:48 #13 type.registry] 
+New type com.objectdb.o.VAL
+
+[2026-05-08 20:51:48 #14 type.registry] 
+New type com.objectdb.o.RFV
+
+[2026-05-08 20:51:48 #15 type.registry] 
+New type domain.Conclave
+
+[2026-05-08 20:51:48 #16 type] 
+Type domain.Conclave is not enhanced.
+
+[2026-05-08 20:51:48 #17 type.registry] 
+New type domain.Papa
+
+[2026-05-08 20:51:48 #18 type] 
+Type domain.Papa is not enhanced.
+
+[2026-05-08 20:51:48 #19 type.registry] 
+New type java.util.ArrayList<domain.Cardenal>
+

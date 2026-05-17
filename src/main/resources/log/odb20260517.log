@@ -1,0 +1,42 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-17 18:37:50 #1 server] 
+Server on port 6136 has started by 25584@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-17 18:42:38 #1 server] 
+Server on port 6136 has started by 9412@LENOVO
+
+[2026-05-17 18:42:49 #2 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Conclave\src\main\resources\db\ConclaveDB.odb' is opened by 9412@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-17 18:42:49 #1 type.registry] 
+New type domain.Persona
+
+[2026-05-17 18:42:49 #2 type.registry] 
+New type domain.Cardenal
+
+[2026-05-17 18:42:49 #3 type] 
+Type domain.Persona is not enhanced.
+
+[2026-05-17 18:42:49 #4 type] 
+Type domain.Cardenal is not enhanced.
+
+[2026-05-17 18:42:49 #5 type.registry] 
+New type domain.Votacion
+
+[2026-05-17 18:42:49 #6 type] 
+Type domain.Votacion is not enhanced.
+
+[2026-05-17 18:42:49 #7 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-05-17 18:42:49 #8 type.registry] 
+New type java.util.ArrayList<domain.Votacion>
+
+[2026-05-17 18:43:02 #3 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Conclave\src\main\resources\db\ConclaveDB.odb' is closed by 9412@LENOVO
+

@@ -1,0 +1,210 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 20:24:19 #1 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\products.temp' is opened by 14228@LENOVO
+
+[2026-05-16 20:24:19 #2 type.registry] 
+New type domain.Persona
+
+[2026-05-16 20:24:19 #3 type.registry] 
+New type domain.Cardenal
+
+[2026-05-16 20:24:19 #4 type] 
+Type domain.Persona is not enhanced.
+
+[2026-05-16 20:24:19 #5 type] 
+Type domain.Cardenal is not enhanced.
+
+[2026-05-16 20:24:19 #6 type.registry] 
+New type domain.Votacion
+
+[2026-05-16 20:24:19 #7 type] 
+Type domain.Votacion is not enhanced.
+
+[2026-05-16 20:24:19 #8 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-05-16 20:24:19 #9 type.registry] 
+New type java.util.ArrayList<domain.Votacion>
+
+[2026-05-16 20:24:31 #10 type.registry] 
+New type com.objectdb.o.LMT
+
+[2026-05-16 20:24:31 #11 type.registry] 
+New type com.objectdb.o.VAL
+
+[2026-05-16 20:24:31 #12 type.registry] 
+New type com.objectdb.o.RFV
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 20:51:08 #1 server] 
+Server on port 6136 has started by 23044@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 20:51:25 #1 server] 
+java.net.BindException: Address already in use: JVM_Bind
+	at java.net.DualStackPlainSocketImpl.bind0(Native Method)
+	at java.net.DualStackPlainSocketImpl.socketBind(DualStackPlainSocketImpl.java:106)
+	at java.net.AbstractPlainSocketImpl.bind(AbstractPlainSocketImpl.java:387)
+	at java.net.PlainSocketImpl.bind(PlainSocketImpl.java:190)
+	at java.net.ServerSocket.bind(ServerSocket.java:390)
+	at java.net.ServerSocket.<init>(ServerSocket.java:252)
+	at java.net.ServerSocket.<init>(ServerSocket.java:196)
+	at com.objectdb.o.SMR.I(SMR.java:259)
+	at com.objectdb.o.SMR.n(SMR.java:159)
+	at com.objectdb.o.TOL.run(TOL.java:116)
+	at com.objectdb.Server.runCommand(Server.java:200)
+	at com.objectdb.Server.run(Server.java:104)
+	at com.objectdb.Server.main(Server.java:63)
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 20:51:53 #1 server] 
+java.net.BindException: Address already in use: JVM_Bind
+	at java.net.DualStackPlainSocketImpl.bind0(Native Method)
+	at java.net.DualStackPlainSocketImpl.socketBind(DualStackPlainSocketImpl.java:106)
+	at java.net.AbstractPlainSocketImpl.bind(AbstractPlainSocketImpl.java:387)
+	at java.net.PlainSocketImpl.bind(PlainSocketImpl.java:190)
+	at java.net.ServerSocket.bind(ServerSocket.java:390)
+	at java.net.ServerSocket.<init>(ServerSocket.java:252)
+	at java.net.ServerSocket.<init>(ServerSocket.java:196)
+	at com.objectdb.o.SMR.I(SMR.java:259)
+	at com.objectdb.o.SMR.n(SMR.java:159)
+	at com.objectdb.o.TOL.run(TOL.java:116)
+	at com.objectdb.Server.runCommand(Server.java:200)
+	at com.objectdb.Server.run(Server.java:104)
+	at com.objectdb.Server.main(Server.java:63)
+
+[2026-05-16 20:55:09 #2 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 23044@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 20:55:10 #1 type.registry] 
+New type domain.Persona
+
+[2026-05-16 20:55:10 #2 type.registry] 
+New type domain.Cardenal
+
+[2026-05-16 20:55:10 #3 type] 
+Type domain.Persona is not enhanced.
+
+[2026-05-16 20:55:10 #4 type] 
+Type domain.Cardenal is not enhanced.
+
+[2026-05-16 20:55:10 #5 type.registry] 
+New type domain.Votacion
+
+[2026-05-16 20:55:10 #6 type] 
+Type domain.Votacion is not enhanced.
+
+[2026-05-16 20:55:10 #7 type.registry] 
+New type java.util.ArrayList<java.lang.Object>
+
+[2026-05-16 20:55:10 #8 type.registry] 
+New type java.util.ArrayList<domain.Votacion>
+
+[2026-05-16 20:55:16 #3 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 23044@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 21:19:03 #1 server] 
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:565)
+	at java.base/sun.nio.ch.Net.bind(Net.java:554)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:389)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:276)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:221)
+	at com.objectdb.o.SMR.I(SMR.java:259)
+	at com.objectdb.o.SMR.n(SMR.java:159)
+	at com.objectdb.o.TOL.run(TOL.java:116)
+	at com.objectdb.Server.runCommand(Server.java:200)
+	at com.objectdb.Server.run(Server.java:104)
+	at com.objectdb.Server.main(Server.java:63)
+
+[2026-05-16 21:19:17 #4 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 23044@LENOVO
+
+[2026-05-16 21:19:18 #5 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 23044@LENOVO
+
+[2026-05-16 21:19:35 #6 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 23044@LENOVO
+
+[2026-05-16 21:19:36 #7 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 23044@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 21:19:47 #1 server] 
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:565)
+	at java.base/sun.nio.ch.Net.bind(Net.java:554)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:389)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:276)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:221)
+	at com.objectdb.o.SMR.I(SMR.java:259)
+	at com.objectdb.o.SMR.n(SMR.java:159)
+	at com.objectdb.o.TOL.run(TOL.java:116)
+	at com.objectdb.Server.runCommand(Server.java:200)
+	at com.objectdb.Server.run(Server.java:104)
+	at com.objectdb.Server.main(Server.java:63)
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 21:24:27 #1 server] 
+Server on port 6136 has started by 11452@LENOVO
+
+[2026-05-16 21:24:36 #2 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 11452@LENOVO
+
+[2026-05-16 21:24:37 #3 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 11452@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 21:25:12 #1 server] 
+Server on port 6136 has started by 9524@LENOVO
+
+[2026-05-16 21:25:13 #2 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 9524@LENOVO
+
+[2026-05-16 21:25:14 #3 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 9524@LENOVO
+
+[2026-05-16 21:25:26 #4 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 9524@LENOVO
+
+[2026-05-16 21:25:27 #5 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 9524@LENOVO
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-05-16 21:25:37 #1 server] 
+Server on port 6136 has started by 16624@LENOVO
+
+[2026-05-16 21:25:43 #2 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 16624@LENOVO
+
+[2026-05-16 21:25:44 #3 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 16624@LENOVO
+
+[2026-05-16 21:25:45 #4 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 16624@LENOVO
+
+[2026-05-16 21:25:46 #5 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 16624@LENOVO
+
+[2026-05-16 21:26:19 #6 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is opened by 16624@LENOVO
+
+[2026-05-16 21:26:20 #7 store] 
+Database 'C:\Users\Usuario\Desktop\INFORMATICA\2 INFORMATICA\2 CUATRIMESTRE\2 - IS\GLOBAL\IMPLEMENTACION\Market26\src\main\resources\db\ConclaveDB.odb' is closed by 16624@LENOVO
+
